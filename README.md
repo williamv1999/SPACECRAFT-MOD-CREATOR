@@ -10,3 +10,5 @@ Version 2.0.0 Preview 9 · SpaceCraft v0.6.27439 · Windows PowerShell 5.1 · Of
 Find your build: Click Open Last Build to find res1.pak, Settings.json, and Build.log. Each build has its own folder under Builds beside the creator. For a manual install, check Create patch only (skip installation) before building.
 
 Change or undo your settings: Use Save Settings or Load Settings to reuse a JSON preset. To undo the creator’s last automatic installation, close the game and click Restore Previous Patch.
+
+To Download, scroll down to Assets, and click on the zip folder
