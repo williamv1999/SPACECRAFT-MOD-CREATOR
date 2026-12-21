@@ -1,6 +1,6 @@
 # SPACECRAFT-MOD-CREATOR
 How to Use SpaceCraft Mod Creator
-Version 2.0.0 Preview 9 · SpaceCraft v0.7.28516 · Windows PowerShell 5.1 · Offline play
+Version 2.0.2 · SpaceCraft v0.7.28516 · Windows PowerShell 5.1 · Offline play
 1. Download and extract. Get the PowerShell ZIP from [File Download](https://github.com/williamv1999/SPACECRAFT-MOD-CREATOR/releases/download/v2.0.0-preview9/SpaceCraft_Mod_Creator_PowerShell_v2.0.2_Game_28516.zip).
 2. Extract all files to a new folder and keep the Config folder with the launcher.
 3. Close SpaceCraft and double-click Start_SpaceCraft_Mod_Creator.bat.
